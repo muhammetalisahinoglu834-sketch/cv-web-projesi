@@ -1,0 +1,80 @@
+/* Genel Ayarlar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2b0329; /* Arka plan gri-mavi tonu */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header (Üst Kısım) */
+header {
+    background-color: #2b0329; /* Koyu lacivert/gri */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Ana Konteyner (Beyaz Kart) */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: rgb(102, 102, 102);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Bölüm Başlıkları */
+h2 {
+    color: #000000;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 8px;
+    margin-top: 25px;
+    font-size: 1.2rem;
+}
+
+/* Beceriler ve Satırlar */
+.skill-row {
+    background-color: #b46dae;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-left: 4px solid #2b0329;
+    font-size: 0.95rem;
+}
+
+/* Projeler */
+.project {
+    margin-bottom: 15px;
+}
+
+.project h3 {
+    color: #000000;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.contact-info {
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+}
